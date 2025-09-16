@@ -1,0 +1,18 @@
+[package]
+name = "polygon-arb-bot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+rusqlite = "0.31"
+log = "0.4"
+env_logger = "0.11"
+
+# ethers split crates
+ethers-providers = "2"
+ethers-contract = "2"
+ethers-core = "2"
+ethers-middleware = "2"

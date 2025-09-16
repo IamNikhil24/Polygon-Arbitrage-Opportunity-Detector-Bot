@@ -1,0 +1,8 @@
+/Users/nikhilkhanchandani/Desktop/task/polygon-arb-bot/target/release/deps/unicode_ident-73404406dddab609.d: /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/lib.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/tables.rs
+
+/Users/nikhilkhanchandani/Desktop/task/polygon-arb-bot/target/release/deps/libunicode_ident-73404406dddab609.rlib: /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/lib.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/tables.rs
+
+/Users/nikhilkhanchandani/Desktop/task/polygon-arb-bot/target/release/deps/libunicode_ident-73404406dddab609.rmeta: /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/lib.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/tables.rs
+
+/Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/lib.rs:
+/Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/tables.rs:

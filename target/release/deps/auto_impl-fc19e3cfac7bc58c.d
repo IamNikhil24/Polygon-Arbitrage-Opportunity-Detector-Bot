@@ -1,0 +1,9 @@
+/Users/nikhilkhanchandani/Desktop/task/polygon-arb-bot/target/release/deps/auto_impl-fc19e3cfac7bc58c.d: /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/lib.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/analyze.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/attr.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/gen.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/proxy.rs
+
+/Users/nikhilkhanchandani/Desktop/task/polygon-arb-bot/target/release/deps/libauto_impl-fc19e3cfac7bc58c.dylib: /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/lib.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/analyze.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/attr.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/gen.rs /Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/proxy.rs
+
+/Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/lib.rs:
+/Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/analyze.rs:
+/Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/attr.rs:
+/Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/gen.rs:
+/Users/nikhilkhanchandani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/auto_impl-1.3.0/src/proxy.rs:
